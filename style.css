@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    max-width: 1100px;
+    background-color:  hsl(30, 54%, 90%);
+    padding: 90px 210px 0 210px;
+}
+
+.first-layer{
+    position: fixed;
+    top: 158px;
+    left: 130px;
+}
+
+.card-wrapper{
+    background-color:  #fff;
+    padding: 25px 25px 0;
+    border-radius: 15px;
+}
+
+.banner{
+    width: 100%;
+    border-radius: 10px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-family: 'Young Serif', sans-serif;
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+p{
+    font-size:16px;
+}
+
+.short-recipe-review{
+    margin-top: 10px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.preparation-time-section-wrapper{
+    margin-top: 25px;
+    background-color:  hsl(330, 100%, 98%);
+    border-radius: 10px;
+}
+
+h3{
+    font-family: 'Outfit', sans-serif;
+    color:hsl(332, 51%, 32%);
+    font-weight: 600;
+    font-size: 17px;
+    padding-top: 20px;
+    padding-left: 25px;
+}
+
+ul{
+    font-family: 'Outfit', sans-serif;
+}
+
+.preparation-time-section-wrapper ul{
+    padding: 0 10px 20px 45px;
+}
+.preparation-time-section-wrapper li,
+.ingredients-list li,
+.instructions-list li{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.preparation-time-section-wrapper span,
+.instructions-list span{
+    font-weight:600
+}
+
+h2{
+    color: hsl(14, 45%, 36%);
+}
+
+.ingredients,
+.instructions,
+.nutrition,
+.nutrition-content{
+    margin-top: 15px;
+}
+
+.ingredients-list,
+.instructions-list{
+    padding: 5px 0 0 20px ;
+}
+
+.line {
+    background-color: hsl(225, 10%, 92%);
+    height: 1px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.instructions-list li::marker{
+    color:hsl(14, 45%, 36%);
+}
+
+.second-layer{
+    position: fixed;
+    top: -295px;
+    right: 130px;
+    z-index: -1;
+}
+
+.calories{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 380px;
+    margin-top: 15px;
+}
+
+.carbs-amount{
+    padding-right: 33px;
+}
+
+.protein-amount,
+.fat-amount{
+    padding-right: 28px;
+}
+
